@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kUfLjTWFN0K2RKg7C1t3Tw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cloud.uipath.com/uipatylhrdle/apps_/default/run/default/ID96b90634eb4947f4a50b86c6ed3d7533" DesignTimeRectangle="1162, 309, 254, 30" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl aria-labelledby='controlLabelidde264516c3a04ab2bd0142e3d3fb3d9a errorLabelidde264516c3a04ab2bd0142e3d3fb3d9a' tag='INPUT' type='text' class='mat-mdc-input-element input ng-tns-c2400808035-1 mat-mdc-form-field-input-control mdc-text-field__input cdk-text-field-autofill-monitored' aaname='' /&gt;" Guid="b3702aed-6895-41de-81b0-659d86d0badc" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='HealingAgents' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1161, 273, 40, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname=' Ph no ' tag='SPAN' type='' class='control-label lable-top' check:innerText='Ph no' /&gt;" Guid="fcbd9892-5f5d-4441-a689-14b385fe0bff" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8176316e88db0603d39233213056beb3.png" xmlns="">0tQ40aY80sUeFMtI2QvvkOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="GDZzzla70U6jjgYZ3Fg2qw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;html app='chrome.exe' title='HealingAgentsDev' /&gt;" Url="cloud.uipath.com/uipatylhrdle/apps_/default/run/default/ID901f8a9514844844bfdc0ea2a1aa7103" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

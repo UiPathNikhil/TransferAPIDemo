@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eiNBg7qYqE-eo6lw_ZjtLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="1205ab20-9613-43eb-a149-d5ffc557a994" CvElementArea="256, 761, 38, 36" CvType="Button" DesignTimeRectangle="267, 768, 18, 18" DesignTimeScaleFactor="1.5" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='I' class='fa fa-search' aaname='' /&gt;" Guid="a803d174-7042-4e94-be0f-2b5d487506a2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1205ab20-9613-43eb-a149-d5ffc557a994" CvTextArea="429, 767, 94, 19" CvTextArgument="91133649" CvType="Text" DesignTimeRectangle="380, 749, 195, 58" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl isleaf='1' type='' tag='TD' class='' aaname='91133649' check:innerText='91133649' /&gt;" Guid="201f76db-c2ee-482f-a32a-06292d8097b2" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ec2c6f4a4841c56c069aa946e2d4075f.png" xmlns="">08A62gPSMHUeTiXnFL_7pOw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bIdiZi88ZUCiiwtpN6TaMg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cloud.uipath.com/uipatylhrdle/apps_/default/run/default/ID96b90634eb4947f4a50b86c6ed3d7533" DesignTimeRectangle="1161, 182, 256, 75" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl tag='NG-COMPONENT' innertext=' Name ' parentclass='root-container' class='jamjam-form-control v2 ng-star-inserted' /&gt;" Guid="47beab34-60b9-4ace-9723-271eda115b84" ScopeSelectorArgument="&lt;html app='chrome.exe' title='HealingAgents' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2719c74274f06f8f4c5e8218d8e2d5b7.png" xmlns="">0ryCQYY1yQ0Owfz2NOsFG4A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

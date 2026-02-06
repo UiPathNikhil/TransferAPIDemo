@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ph no",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "DlpsedLL00aWLIbYu8dtBQ",
+  "Reference": "UeYk0eMcR0WIEbG9d6onFQ/DlpsedLL00aWLIbYu8dtBQ",
+  "ParentRef": "UeYk0eMcR0WIEbG9d6onFQ/did0xe5L90q0pVumbaYICQ",
+  "Created": "2025-01-28T11:37:09.232826Z",
+  "Updated": "2025-01-28T11:37:09.232826Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

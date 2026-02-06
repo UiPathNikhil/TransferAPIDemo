@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge ACME System 1 - Download Monthly Report",
+  "Type": "Screen",
+  "Id": "ODS0kCaAnkyaF18T5kIYlw",
+  "Reference": "opikcsopCkCZVolz51j6gw/ODS0kCaAnkyaF18T5kIYlw",
+  "ParentRef": "opikcsopCkCZVolz51j6gw/qdoEDPFioUCMLDSo5HL9Rg",
+  "Created": "2025-02-06T09:06:44.0345249Z",
+  "Updated": "2025-02-06T09:06:44.0345249Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.12.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

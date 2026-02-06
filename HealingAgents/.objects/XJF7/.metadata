@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome HealingAgents",
+  "Type": "App",
+  "Id": "XJF7HufTdkCuVAVwLkJ6XA",
+  "Reference": "UeYk0eMcR0WIEbG9d6onFQ/XJF7HufTdkCuVAVwLkJ6XA",
+  "Created": "2025-01-28T10:55:23.1105348Z",
+  "Updated": "2025-01-28T10:55:23.1105348Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

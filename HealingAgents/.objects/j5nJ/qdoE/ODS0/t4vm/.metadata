@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download Report(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "t4vmww7k7kWU9ZIUaGm6RA",
+  "Reference": "opikcsopCkCZVolz51j6gw/t4vmww7k7kWU9ZIUaGm6RA",
+  "ParentRef": "opikcsopCkCZVolz51j6gw/ODS0kCaAnkyaF18T5kIYlw",
+  "Created": "2025-02-06T09:12:22.9592507Z",
+  "Updated": "2025-02-06T09:12:22.9592507Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.12.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

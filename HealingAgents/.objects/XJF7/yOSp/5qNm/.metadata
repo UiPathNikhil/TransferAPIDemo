@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome HealingAgents(1)",
+  "Type": "Screen",
+  "Id": "5qNmiKOgFEiQVBkD8MN44w",
+  "Reference": "UeYk0eMcR0WIEbG9d6onFQ/5qNmiKOgFEiQVBkD8MN44w",
+  "ParentRef": "UeYk0eMcR0WIEbG9d6onFQ/yOSpkzqBaEqZl-_lgXDeuw",
+  "Created": "2025-01-28T11:07:12.9069107Z",
+  "Updated": "2025-01-28T11:07:12.9069107Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "type": "NClick",
+        "path": "NClick.svg"
+    },
+    {
+        "type": "NTypeInto",
+        "path": "NTypeInto.svg"
+    },
+    {
+        "type": "NGetText",
+        "path": "NGetText.svg"
+    },
+    {
+        "type": "NMouseScroll",
+        "path": "NMouseScroll.svg"
+    },
+    {
+        "type": "NTakeScreenshot",
+        "path": "NTakeScreenshot.svg"
+    },
+    {
+        "type": "NHover",
+        "path": "NHover.svg"
+    },
+    {
+        "type": "NGetAttribute",
+        "path": "NGetAttribute.svg"
+    },
+    {
+        "type": "NGetUrl",
+        "path": "NGetUrl.svg"
+    },
+    {
+        "type": "NSelectItem",
+        "path": "NSelectItem.svg"
+    }
+]

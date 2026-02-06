@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BItp0YSocku9KebDFQQrtg" Reference="opikcsopCkCZVolz51j6gw/RWYtvCe3nU2j-BwJvFkxmw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/91133649" CVScreenId="cd26fa0c-0250-4b17-a68d-991d970de679" CvElementArea="254, 715, 311, 53" CvTextArea="299, 731, 247, 24" CvType="Button" DesignTimeRectangle="256, 718, 307, 50" DesignTimeScaleFactor="1.5" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname=' Save Check Request' tag='BUTTON' /&gt;" Guid="d5763248-f012-427f-8f62-925585d53a01" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector" Version="V5" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="cd26fa0c-0250-4b17-a68d-991d970de679" DesignTimeRectangle="256, 643, 560, 30" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H4' /&gt;" Guid="2e87f54a-43a3-4f7e-a25b-045cbdc86f74" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fb55c1446d4bb75a1d2b485c88945d61.png" xmlns="">0q5JmkR6abUyvq1_2btTSXw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="orMFkpH8-kaG5BJeGhR1iA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cloud.uipath.com/uipatylhrdle/apps_/default/run/default/ID901f8a9514844844bfdc0ea2a1aa7103" DesignTimeRectangle="931, 737, 80, 47" DesignTimeScaleFactor="1.2000000476837158" FuzzySelectorArgument="&lt;webctrl aaname='Submit' tag='BUTTON' type='button' check:text='Submit' /&gt;" Guid="11ddf1a1-2a54-4c96-875b-1812925e25a1" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='HealingAgentsDev' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7c9b391271a8c451eb59244f8214c52b.png" xmlns="">02y2sIY0IDUuCt3GZF5IaVw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
